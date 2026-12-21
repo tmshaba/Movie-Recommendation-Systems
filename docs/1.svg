@@ -1,0 +1,213 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1346.28 1284" width="1346.28" height="1284" style="--bg:#141414;--fg:#fafafa;--line:#8a8a8a;--accent:#8cb7fa;--muted:#b5b5b5;--surface:#1f1f1f;--border:#424242">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Google%20Sans:wght@400;500;600;700&amp;display=swap');
+  @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;display=swap');
+  text { font-family: 'Google Sans', system-ui, sans-serif; }
+  .mono { font-family: 'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, monospace; }
+  svg {
+    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
+    --_text:          var(--fg);
+    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
+    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
+    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
+    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
+    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
+    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
+    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
+    --_group-fill:    var(--bg);
+    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
+    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
+    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
+  }
+</style>
+<defs>
+  <marker id="cls-inherit" markerWidth="12" markerHeight="10" refX="12" refY="5" orient="auto-start-reverse">
+    <polygon points="0 0, 12 5, 0 10" fill="var(--bg)" stroke="var(--_arrow)" stroke-width="1.5" />
+  </marker>
+  <marker id="cls-composition" markerWidth="12" markerHeight="10" refX="0" refY="5" orient="auto-start-reverse">
+    <polygon points="6 0, 12 5, 6 10, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="1" />
+  </marker>
+  <marker id="cls-aggregation" markerWidth="12" markerHeight="10" refX="0" refY="5" orient="auto-start-reverse">
+    <polygon points="6 0, 12 5, 6 10, 0 5" fill="var(--bg)" stroke="var(--_arrow)" stroke-width="1.5" />
+  </marker>
+  <marker id="cls-arrow" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto-start-reverse">
+    <polyline points="0 0, 8 3, 0 6" fill="none" stroke="var(--_arrow)" stroke-width="1.5" />
+  </marker>
+</defs>
+<polyline class="class-relationship" data-from="IMovieRepository" data-to="FileMovieRepository" data-type="realization" data-marker-at="from" points="912.2800000000001,956.8 912.28,1116" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-start="url(#cls-inherit)" />
+<polyline class="class-relationship" data-from="IUserRepository" data-to="FileUserRepository" data-type="realization" data-marker-at="from" points="644.9,372 644.9,432" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-start="url(#cls-inherit)" />
+<polyline class="class-relationship" data-from="IRecommender" data-to="ContentRecommender" data-type="realization" data-marker-at="from" points="1083.9466666666667,358.66666666666663 1083.9466666666667,458.6666666666667" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-start="url(#cls-inherit)" />
+<polyline class="class-relationship" data-from="IRecommender" data-to="PopularityRecommender" data-type="realization" data-marker-at="from" points="968.6133333333333,358.66666666666663 968.6133333333333,382 758.6,382 758.6,660" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-start="url(#cls-inherit)" />
+<polyline class="class-relationship" data-from="Recommendation" data-to="Movie" data-type="composition" data-marker-at="from" points="130.5,148 130.5,208" fill="none" stroke="var(--_line)" stroke-width="1" marker-start="url(#cls-composition)" />
+<polyline class="class-relationship" data-from="ContentRecommender" data-to="IMovieRepository" data-type="association" data-marker-at="to" points="1028.48,586.6666666666667 1028.48,610 935,610 935,852.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#cls-arrow)" />
+<polyline class="class-relationship" data-from="ContentRecommender" data-to="TasteAnalyzer" data-type="association" data-marker-at="to" points="1139.4133333333334,586.6666666666667 1139.4133333333334,686.6666666666666" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#cls-arrow)" />
+<polyline class="class-relationship" data-from="PopularityRecommender" data-to="IMovieRepository" data-type="association" data-marker-at="to" points="758.6,768 758.6,778 889.56,778 889.5600000000001,852.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#cls-arrow)" />
+<polyline class="class-relationship" data-from="CatalogService" data-to="IMovieRepository" data-type="association" data-marker-at="to" points="371.1,570 371.1,788 844.12,788 844.1200000000001,852.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#cls-arrow)" />
+<polyline class="class-relationship" data-from="TasteAnalyzer" data-to="User" data-type="dependency" data-marker-at="to" points="1186.08,754.6666666666666 1186.0800000000002,828" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#cls-arrow)" />
+<polyline class="class-relationship" data-from="TasteAnalyzer" data-to="IMovieRepository" data-type="dependency" data-marker-at="to" points="1092.7466666666667,754.6666666666666 1092.7466666666667,778 980.44,778 980.44,852.8" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#cls-arrow)" />
+<polyline class="class-relationship" data-from="ConsoleUI" data-to="CatalogService" data-type="association" data-marker-at="to" points="856.58,168 856.58,178 371.1,178 371.1,462" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#cls-arrow)" />
+<polyline class="class-relationship" data-from="ConsoleUI" data-to="IUserRepository" data-type="association" data-marker-at="to" points="941.4300000000001,168 941.4300000000001,188 644.9,188 644.9,228" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#cls-arrow)" />
+<polyline class="class-relationship" data-from="ConsoleUI" data-to="IRecommender" data-type="association" data-marker-at="to" points="1026.28,168 1026.28,254.66666666666666" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#cls-arrow)" />
+<g class="class-node" data-id="Movie" data-label="Movie">
+  <rect x="40" y="208" width="181" height="228" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="40" y="208" width="181" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="130.5" y="224" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">Movie</text>
+  <line x1="40" y1="240" x2="221" y2="240" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="48" y="254" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">id_</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">int</tspan></text>
+  <text x="48" y="274" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">title_</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">string</tspan></text>
+  <text x="48" y="294" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">year_</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">int</tspan></text>
+  <text x="48" y="314" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">genres_</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">vector~string~</tspan></text>
+  <text x="48" y="334" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">director_</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">string</tspan></text>
+  <text x="48" y="354" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">tags_</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">vector~string~</tspan></text>
+  <text x="48" y="374" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">rating_</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">double</tspan></text>
+  <line x1="40" y1="388" x2="221" y2="388" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="48" y="402" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">hasGenre(genre)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">bool</tspan></text>
+  <text x="48" y="422" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">hasTag(tag)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">bool</tspan></text>
+</g>
+<g class="class-node" data-id="User" data-label="User">
+  <rect x="1065.88" y="828" width="240.4" height="228" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="1065.88" y="828" width="240.4" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="1186.0800000000002" y="844" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">User</text>
+  <line x1="1065.88" y1="860" x2="1306.2800000000002" y2="860" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1073.88" y="874" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">id_</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">int</tspan></text>
+  <text x="1073.88" y="894" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">username_</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">string</tspan></text>
+  <text x="1073.88" y="914" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">favoriteGenres_</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">vector~string~</tspan></text>
+  <text x="1073.88" y="934" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">dislikedGenres_</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">vector~string~</tspan></text>
+  <text x="1073.88" y="954" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">ratings_</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">unordered_map~int,int~</tspan></text>
+  <text x="1073.88" y="974" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">watchlist_</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">vector~int~</tspan></text>
+  <line x1="1065.88" y1="988" x2="1306.2800000000002" y2="988" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1073.88" y="1002" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">rateMovie(movieId, score)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">void</tspan></text>
+  <text x="1073.88" y="1022" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">hasRated(movieId)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">bool</tspan></text>
+  <text x="1073.88" y="1042" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">isGenreDisliked(genre)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">bool</tspan></text>
+</g>
+<g class="class-node" data-id="Recommendation" data-label="Recommendation">
+  <rect x="69.7" y="40" width="121.6" height="108" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="69.7" y="40" width="121.6" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="130.5" y="56" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">Recommendation</text>
+  <line x1="69.7" y1="72" x2="191.3" y2="72" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="77.7" y="86" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">movie</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Movie</tspan></text>
+  <text x="77.7" y="106" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">score</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">double</tspan></text>
+  <text x="77.7" y="126" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">reason</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">string</tspan></text>
+  <line x1="69.7" y1="140" x2="191.3" y2="140" stroke="var(--_node-stroke)" stroke-width="0.75" />
+</g>
+<g class="class-node" data-id="IMovieRepository" data-label="IMovieRepository" data-annotation="interface">
+  <rect x="798.6800000000001" y="852.8" width="227.2" height="104" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="798.6800000000001" y="852.8" width="227.2" height="48" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="912.2800000000001" y="864.8" text-anchor="middle" dy="0.35em" font-size="10" font-weight="500" font-style="italic" fill="var(--_text-muted)">&lt;&lt;interface&gt;&gt;</text>
+  <text x="912.2800000000001" y="882.8" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">IMovieRepository</text>
+  <line x1="798.6800000000001" y1="900.8" x2="1025.88" y2="900.8" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <line x1="798.6800000000001" y1="908.8" x2="1025.88" y2="908.8" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="806.6800000000001" y="922.8" class="mono" dy="0.35em" font-size="11" font-weight="400" font-style="italic"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">getAll()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">* vector~Movie~</tspan></text>
+  <text x="806.6800000000001" y="942.8" class="mono" dy="0.35em" font-size="11" font-weight="400" font-style="italic"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">getById(id)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">* optional~Movie~</tspan></text>
+</g>
+<g class="class-node" data-id="FileMovieRepository" data-label="FileMovieRepository">
+  <rect x="805.28" y="1116" width="214" height="128" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="805.28" y="1116" width="214" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="912.28" y="1132" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">FileMovieRepository</text>
+  <line x1="805.28" y1="1148" x2="1019.28" y2="1148" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="813.28" y="1162" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">filePath_</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">string</tspan></text>
+  <text x="813.28" y="1182" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">movies_</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">vector~Movie~</tspan></text>
+  <line x1="805.28" y1="1196" x2="1019.28" y2="1196" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="813.28" y="1210" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">getAll()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">vector~Movie~</tspan></text>
+  <text x="813.28" y="1230" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">getById(id)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">optional~Movie~</tspan></text>
+</g>
+<g class="class-node" data-id="IUserRepository" data-label="IUserRepository" data-annotation="interface">
+  <rect x="534.6" y="228" width="220.6" height="144" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="534.6" y="228" width="220.6" height="48" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="644.9" y="240" text-anchor="middle" dy="0.35em" font-size="10" font-weight="500" font-style="italic" fill="var(--_text-muted)">&lt;&lt;interface&gt;&gt;</text>
+  <text x="644.9" y="258" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">IUserRepository</text>
+  <line x1="534.6" y1="276" x2="755.2" y2="276" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <line x1="534.6" y1="284" x2="755.2" y2="284" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="542.6" y="298" class="mono" dy="0.35em" font-size="11" font-weight="400" font-style="italic"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">getAll()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">* vector~User~</tspan></text>
+  <text x="542.6" y="318" class="mono" dy="0.35em" font-size="11" font-weight="400" font-style="italic"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">getById(id)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">* optional~User~</tspan></text>
+  <text x="542.6" y="338" class="mono" dy="0.35em" font-size="11" font-weight="400" font-style="italic"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">add(user)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">* void</tspan></text>
+  <text x="542.6" y="358" class="mono" dy="0.35em" font-size="11" font-weight="400" font-style="italic"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">saveAll()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">* void</tspan></text>
+</g>
+<g class="class-node" data-id="FileUserRepository" data-label="FileUserRepository">
+  <rect x="541.2" y="432" width="207.4" height="168" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="541.2" y="432" width="207.4" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="644.9000000000001" y="448" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">FileUserRepository</text>
+  <line x1="541.2" y1="464" x2="748.6" y2="464" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="549.2" y="478" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">filePath_</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">string</tspan></text>
+  <text x="549.2" y="498" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">users_</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">vector~User~</tspan></text>
+  <line x1="541.2" y1="512" x2="748.6" y2="512" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="549.2" y="526" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">getAll()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">vector~User~</tspan></text>
+  <text x="549.2" y="546" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">getById(id)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">optional~User~</tspan></text>
+  <text x="549.2" y="566" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">add(user)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">void</tspan></text>
+  <text x="549.2" y="586" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">saveAll()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">void</tspan></text>
+</g>
+<g class="class-node" data-id="IRecommender" data-label="IRecommender" data-annotation="interface">
+  <rect x="853.28" y="254.66666666666666" width="346" height="104" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="853.28" y="254.66666666666666" width="346" height="48" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="1026.28" y="266.66666666666663" text-anchor="middle" dy="0.35em" font-size="10" font-weight="500" font-style="italic" fill="var(--_text-muted)">&lt;&lt;interface&gt;&gt;</text>
+  <text x="1026.28" y="284.66666666666663" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">IRecommender</text>
+  <line x1="853.28" y1="302.66666666666663" x2="1199.28" y2="302.66666666666663" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <line x1="853.28" y1="310.66666666666663" x2="1199.28" y2="310.66666666666663" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="861.28" y="324.66666666666663" class="mono" dy="0.35em" font-size="11" font-weight="400" font-style="italic"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">getName()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">* string</tspan></text>
+  <text x="861.28" y="344.66666666666663" class="mono" dy="0.35em" font-size="11" font-weight="400" font-style="italic"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">recommend(user, count)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">* vector~Recommendation~</tspan></text>
+</g>
+<g class="class-node" data-id="TasteAnalyzer" data-label="TasteAnalyzer">
+  <rect x="999.4133333333333" y="686.6666666666666" width="280" height="68" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="999.4133333333333" y="686.6666666666666" width="280" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="1139.4133333333334" y="702.6666666666666" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">TasteAnalyzer</text>
+  <line x1="999.4133333333333" y1="718.6666666666666" x2="1279.4133333333334" y2="718.6666666666666" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <line x1="999.4133333333333" y1="726.6666666666666" x2="1279.4133333333334" y2="726.6666666666666" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1007.4133333333333" y="740.6666666666666" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">analyze(user, movieRepo)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">TasteProfile</tspan></text>
+</g>
+<g class="class-node" data-id="ContentRecommender" data-label="ContentRecommender">
+  <rect x="917.5466666666666" y="458.6666666666667" width="332.8" height="128" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="917.5466666666666" y="458.6666666666667" width="332.8" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="1083.9466666666667" y="474.6666666666667" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">ContentRecommender</text>
+  <line x1="917.5466666666666" y1="490.6666666666667" x2="1250.3466666666666" y2="490.6666666666667" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="925.5466666666666" y="504.6666666666667" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">movieRepo_</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">IMovieRepository&amp;</tspan></text>
+  <text x="925.5466666666666" y="524.6666666666667" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">analyzer_</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">TasteAnalyzer</tspan></text>
+  <line x1="917.5466666666666" y1="538.6666666666667" x2="1250.3466666666666" y2="538.6666666666667" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="925.5466666666666" y="552.6666666666667" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">getName()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">string</tspan></text>
+  <text x="925.5466666666666" y="572.6666666666667" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">recommend(user, count)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">vector~Recommendation~</tspan></text>
+</g>
+<g class="class-node" data-id="PopularityRecommender" data-label="PopularityRecommender">
+  <rect x="592.2" y="660" width="332.8" height="108" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="592.2" y="660" width="332.8" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="758.6" y="676" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">PopularityRecommender</text>
+  <line x1="592.2" y1="692" x2="925" y2="692" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="600.2" y="706" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">movieRepo_</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">IMovieRepository&amp;</tspan></text>
+  <line x1="592.2" y1="720" x2="925" y2="720" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="600.2" y="734" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">getName()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">string</tspan></text>
+  <text x="600.2" y="754" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">recommend(user, count)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">vector~Recommendation~</tspan></text>
+</g>
+<g class="class-node" data-id="CatalogService" data-label="CatalogService">
+  <rect x="241" y="462" width="260.2" height="108" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="241" y="462" width="260.2" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="371.1" y="478" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">CatalogService</text>
+  <line x1="241" y1="494" x2="501.2" y2="494" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="249" y="508" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">movieRepo_</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">IMovieRepository&amp;</tspan></text>
+  <line x1="241" y1="522" x2="501.2" y2="522" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="249" y="536" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">searchByTitle(query)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">vector~Movie~</tspan></text>
+  <text x="249" y="556" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">filterByGenre(genre)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">vector~Movie~</tspan></text>
+</g>
+<g class="class-node" data-id="ConsoleUI" data-label="ConsoleUI">
+  <rect x="771.73" y="40" width="339.4" height="128" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="771.73" y="40" width="339.4" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="941.4300000000001" y="56" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">ConsoleUI</text>
+  <line x1="771.73" y1="72" x2="1111.13" y2="72" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="779.73" y="86" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">catalogService_</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">CatalogService&amp;</tspan></text>
+  <text x="779.73" y="106" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">userRepo_</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">IUserRepository&amp;</tspan></text>
+  <text x="779.73" y="126" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">recommenders_</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">vector~unique_ptr~IRecommender~~</tspan></text>
+  <line x1="771.73" y1="140" x2="1111.13" y2="140" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="779.73" y="154" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">run()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">void</tspan></text>
+</g>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</svg>

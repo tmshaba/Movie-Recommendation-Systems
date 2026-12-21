@@ -1,0 +1,4 @@
+.\build\test_models.exe
+.\build\test_analyzer.exe
+.\build\test_recommenders.exe
+.\build\movie_recommender.exe
